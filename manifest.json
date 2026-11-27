@@ -1,0 +1,11 @@
+{
+"name": "Ango-Tech",
+"short_name": "Ango-Tech",
+"description": "Uma plataforma para ajudar a juventude.",
+"start_url": "./",
+"scope": "./",
+"display": "standalone",
+"background_color": "#ffffff",
+"theme_color": "#063b70",
+"lang": "pt"
+}
