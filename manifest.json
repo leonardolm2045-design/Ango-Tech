@@ -7,12 +7,12 @@
 "display": "standalone",
 "background_color": "#ffffff",
 "theme_color": "#063b70",
-"lang": "pt"
-,
+"lang": "pt",
 "icons": [
-  {
-    "src": "./icon-512.png",
-    "sizes": "1024x1024",
-    "type": "image/png"
-  }
-]}
+{
+"src": "./icon-512.png",
+"sizes": "1024x1024",
+"type": "image/png"
+}
+]
+}
