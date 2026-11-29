@@ -68,7 +68,6 @@ if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("./sw.js");
   });
 }
-</script>
 <body>
 
 <header>
@@ -129,6 +128,12 @@ desenvolver talentos e encontrar oportunidades profissionais.</p>
 <p>© 2026 Ango-Tech</p>
 <p>Ajudar a juventude é construir o futuro!</p>
 </footer>
-
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+    </script>
 </body>
   </html>
